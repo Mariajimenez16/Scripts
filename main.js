@@ -4,7 +4,10 @@ let correos = [
     "juan.jaramillog@upb.edu.co",
     "mjuan.her@upb.edu.co",
     "manu@hotmail.com",
-    "maria@gmail.com"
+    "maria@gmail.com", 
+    "juanj.restrepo@upb.edu.co",
+    "hola"
+
 ]
 
 correosFiltrados = correos.filter(correo => correo.endsWith("@upb.edu.co"))
@@ -12,3 +15,4 @@ correosFiltrados = correos.filter(correo => correo.endsWith("@upb.edu.co"))
 correosFiltrados.forEach(correo => {
     console.log(correo)  
 });
+
