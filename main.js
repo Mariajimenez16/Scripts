@@ -6,7 +6,8 @@ let correos = [
     "manu@hotmail.com",
     "maria@gmail.com", 
     "juanj.restrepo@upb.edu.co",
-    "hola"
+    "hola",
+    "xoxo"
 
 ]
 
